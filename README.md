@@ -1,5 +1,5 @@
 # llm-rag
-A practical developer repository exploring Large Language Models (LLMs), text embeddings, vector search, and Retrieval-Augmented Generation (RAG) from scratch.
+A practical developer repository exploring Large Language Models (LLMs), text embeddings, vector search, and Retrieval-Augmented Generation (RAG) from scratch. This is a course like repo.
 
 ## Repository Structure
 
